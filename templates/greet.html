@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head lang="en">
+        <title>
+            Greet-API
+        </title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2 id="error"></h2>
+        <h2 id="result"></h2>
+        <form id="greetForm">
+            <label for="name">Your name:</label>
+            <input type="text" id="name" name="name" placeholder="Name:"required>
+            <button type="submit">Submit</button>
+
+        </form>
+        <script src="{{url_for('static',filename='js/front.js')}}"></script>
+    </body>
+</html>
